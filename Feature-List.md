@@ -7,17 +7,21 @@
 * Users can create, edit, and remove their own posts.
 # 4. Job Posts
 * Users can create, edit, and remove their own job posts.
-* Users can add other users as collaborators for their own job posts
 # 5. Comments
 * Users can leave comments on posts.
 * Users can edit or delete their own comments.
-# 6. Profiles
+# 6. Likes
+* Users can like/unlike posts and comments.
+# 7. Profiles
 * Users can create a profile that displays their full name, bio, location, and employment/education history.
 * Users can edit their profile/cover picture.
 * Users can view the posts/comments they have created in the past.
-# 7. Connections
+# 8. Connections
 * Users can add or remove connections.
-# 8. Home/Newsfeed
+# 9. Home/Newsfeed
 * Newsfeed displays all posts regardless of connection.
 * Users can view posts made by their connections sorted by time descending.
 * Users can comment or click on other users' icons to visit profiles.
+# 10. Search
+* Users can search for other users by first/last name and navigate to the selected user's profile page.
+# 11. Production README
