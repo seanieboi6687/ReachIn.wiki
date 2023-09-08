@@ -15,4 +15,9 @@
 * Users can create a profile that displays their full name, bio, location, and employment/education history.
 * Users can edit their profile/cover picture.
 * Users can view the posts/comments they have created in the past.
-# 
+# 7. Connections
+* Users can add or remove connections.
+# 8. Home/Newsfeed
+* Newsfeed displays all posts regardless of connection.
+* Users can view posts made by their connections sorted by time descending.
+* Users can comment or click on other users' icons to visit profiles.
