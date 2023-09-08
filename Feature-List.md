@@ -1,4 +1,4 @@
-#1.  Hosting on Render
+1.  Hosting on Render
 # User Auth
 * Users can sign up, sign in, sign out.
 * Users can use a Demo login to access the website without signing up.
