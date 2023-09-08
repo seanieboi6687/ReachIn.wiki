@@ -15,7 +15,7 @@
 * Users can edit their profile/cover picture.
 * Users can view the posts/comments they have created in the past.
 # 7. Connections
-* Users can add or remove connections.
+* Users can view/add/remove connections.
 # 8. Home/Newsfeed
 * Newsfeed displays all posts regardless of connection.
 * Users can view posts made by their connections sorted by time descending.
