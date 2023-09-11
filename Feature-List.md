@@ -18,11 +18,11 @@
 * Users can view posts made by their connections sorted by time descending.
 # 7. Likes
 * Users can like/unlike posts and comments.
-# 8. Search
-* Users can search for other users by first/last name and navigate to the selected user's profile page.
-# 9. Production README
-# 10. Future 
+# 8. Production README
+# 9. Future 
 1. Connection Request/Acceptance
 2. Messaging
 3. Job listing collaborators
 4. Job Search Filter
+5. Search
+6. Job Postings
