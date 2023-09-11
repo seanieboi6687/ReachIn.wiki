@@ -6,18 +6,18 @@
 # 3. Comments
 * Users can leave comments on posts.
 * Users can edit or delete their own comments.
+* Comment section can be expanded from the post it belongs to within the newsfeed.
 # 4. Profiles
 * Users can create a profile that displays their full name, bio, location, and employment/education history.
 * Users can edit their profile/cover picture.
 * Users can view the posts/comments they have created in the past.
 # 5. Connections
 * Users can view/add/remove connections.
-# 6. Likes
-* Users can like/unlike posts and comments.
-# 7. Home/Newsfeed
+# 6. Posts
 * Newsfeed displays all posts regardless of connection.
 * Users can view posts made by their connections sorted by time descending.
-* Users can comment or click on other users' icons to visit profiles.
+# 7. Likes
+* Users can like/unlike posts and comments.
 # 8. Search
 * Users can search for other users by first/last name and navigate to the selected user's profile page.
 # 9. Production README
