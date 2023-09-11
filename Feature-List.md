@@ -23,3 +23,8 @@
 # 9. Search
 * Users can search for other users by first/last name and navigate to the selected user's profile page.
 # 10. Production README
+# 11. Future 
+1. Connection Request/Acceptance
+2. Messaging
+3. Job listing collaborators
+4. Job Search Filter
