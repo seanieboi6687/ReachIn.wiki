@@ -6,4 +6,4 @@ Welcome to the ReachOut wiki!
 * [Database Scheme](https://github.com/seanieboi6687/ReachOut/wiki/Database-Scheme)
 * [Frontend State](https://github.com/seanieboi6687/ReachOut/wiki/Frontend-State)
 * [Frontend Routes](https://github.com/seanieboi6687/ReachOut/wiki/Frontend-Routes)
-* [Backend State](https://github.com/seanieboi6687/ReachOut/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/seanieboi6687/ReachOut/wiki/Backend-Routes)
