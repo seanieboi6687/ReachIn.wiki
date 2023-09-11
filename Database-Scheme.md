@@ -26,20 +26,6 @@
 * belongs_to: author
 * has_many: comments
 * has_many: likes
-# Job Posts
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| owner_id     | integer   | not null, indexed, foreign key |
-| title        | text      | not null                       |
-| description  | text      | not null                       |
-| location     | text      | not null                       |
-| salary       | text      | not null                       |
-| company_name | text      | not null                       |
-| company_info | text      | not null                       |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
-* belongs_to: owner
 # Comments
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
