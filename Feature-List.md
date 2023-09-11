@@ -11,11 +11,11 @@
 * Users can create a profile that displays their full name, bio, location, and employment/education history.
 * Users can edit their profile/cover picture.
 * Users can view the posts/comments they have created in the past.
-# 5. Connections (2 Days)
-* Users can view/add/remove connections.
-# 6. Posts (2 Days)
+# 5. Posts (2 Days)
 * Newsfeed displays all posts regardless of connection.
 * Users can view posts made by their connections sorted by time descending.
+# 6. Connections (2 Days)
+* Users can view/add/remove connections.
 # 7. Likes (1.5 Days)
 * Users can like/unlike posts and comments.
 # 8. Production README (0.5 Days)
