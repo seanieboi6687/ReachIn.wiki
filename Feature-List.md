@@ -20,7 +20,7 @@
 # 7. Likes (1.5 Days)
 * Users can like/unlike posts and comments.
 # 8. Production README (0.5 Days)
-# 9. Future 
+# 9. Future/Bonuses
 1. Connection Request/Acceptance
 2. Messaging
 3. Job listing collaborators
