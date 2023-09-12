@@ -7,3 +7,4 @@ Welcome to the ReachOut wiki!
 * [Frontend State](https://github.com/seanieboi6687/ReachOut/wiki/Frontend-State)
 * [Frontend Routes](https://github.com/seanieboi6687/ReachOut/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/seanieboi6687/ReachOut/wiki/Backend-Routes)
+* [Sample State](https://github.com/seanieboi6687/ReachOut/wiki/Sample-State)
