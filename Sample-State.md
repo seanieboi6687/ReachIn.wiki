@@ -78,5 +78,11 @@
         email: ["Email is invalid."],
         password: ["Password is invalid."]
     },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
+
+
 }
 ```
