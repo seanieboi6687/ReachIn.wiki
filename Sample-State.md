@@ -75,7 +75,7 @@
     },
     session: { currentUserId: 1 },
     errors: {
-        email: ["Email is invalid."]
+        email: ["Email is invalid."],
         password: ["Password is invalid."]
     },
 }
