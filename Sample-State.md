@@ -5,8 +5,8 @@
                 1: {
                    id: 1, 
                    email: "sample1@email.com",
-                   firstName: 'Sample1',
-                   lastName: 'Sample11',
+                   firstName: 'Samplefirst',
+                   lastName: 'Samplelast',
                    birthday: '1996-10-09',
                    bio: 'my-bio',
                    coverSrc: 'img-source-url'
@@ -17,16 +17,16 @@
                   id: 1,
                   authorId: 1,
                   profileUserId: 1,
-                  body: 'post-body1',
-                  photoSrc: 'photo-source-url',
+                  body: 'sample-post 1',
+                  photoSrc: 'photo-source-url1',
                   likes: []
               },   
               2: {
                   id: 2,
                   authorId:1,
                   profileUserId: 2,
-                  body: 'post-body2',
-                  photoSrc: 'photo-source-url',
+                  body: 'sample-post 2',
+                  photoSrc: 'photo-source-url2',
                   likes: []
               }
         },
