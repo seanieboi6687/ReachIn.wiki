@@ -59,5 +59,5 @@
 | like_type   | string    | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* foreign_key: liker_id
+* foreign_key: liker_id (users table)
 * belongs_to: liker
