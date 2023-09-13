@@ -1,7 +1,7 @@
 # users
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
+| ```id```              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
 | phone_number    | string    | not null                  |
 | first_name      | string    | not null                  |
