@@ -23,3 +23,7 @@
 * ```GET /api/connections/:connection_id``` - GET a single connection
 * ```POST /api/connections/new``` - CREATE a connection
 * ```DELETE /api/connections/:connection_id``` - DELETE a connection
+# ```likes```
+* ```GET /api/likes``` GET all likes
+* ```POST /api/likes/new``` CREATE a like
+* ```DELETE /api/likes/:like_id``` DELETE a like
