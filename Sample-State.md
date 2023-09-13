@@ -19,7 +19,6 @@
                   profileUserId: 1,
                   body: 'sample-post 1',
                   photoSrc: 'photo-source-url1',
-                  likes: []
               },   
               2: {
                   id: 2,
@@ -27,7 +26,6 @@
                   profileUserId: 2,
                   body: 'sample-post 2',
                   photoSrc: 'photo-source-url2',
-                  likes: []
               }
         },
         comments: {
@@ -36,14 +34,12 @@
                    authorId: 1,
                    postId: 1, 
                    body: 'comment-body1',
-                   likes: [],
               },
               2: {
                    id: 2,
                    authorId: 2,
                    postId: 2,
                    body: 'comment-body2',
-                   likes: [],
               }
         },
         connections: {
