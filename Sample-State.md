@@ -57,14 +57,10 @@
         likes: {
               1: {
                    id: 1,
-                   likeableId: 1,
-                   likeableType: 'Post', 
                    likerId: 1
               },
               2: {
                    id: 2,
-                   likeableId: 1,
-                   likeableType: 'Comment', 
                    likerId: 1
               }
         }
