@@ -19,4 +19,4 @@
 * ```GET /api/connections``` GET all connections
 * ```GET /api/connections/:connection_id``` GET a single connection
 * ```POST /api/connections/new``` CREATE a connection
-* ```DELETE /api/connections/:connection_id`` DELETE a connection
+* ```DELETE /api/connections/:connection_id``` DELETE a connection
