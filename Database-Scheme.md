@@ -15,7 +15,7 @@
 * has_many: likes
 * has_many: connections
 # posts
-| column name | data type | details                        |
+| column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | author_id   | integer   | not null, indexed, foreign key |
