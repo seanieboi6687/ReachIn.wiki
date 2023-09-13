@@ -1,4 +1,4 @@
-# users
+# Users
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 | ```id```              | integer   | not null, primary key     |
@@ -14,7 +14,7 @@
 * has_many: comments
 * has_many: likes
 * has_many: connections
-# posts
+# Posts
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, primary key          |
@@ -26,7 +26,7 @@
 * belongs_to: author
 * has_many: comments
 * has_many: likes
-# comments
+# Comments
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, primary key          |
@@ -39,7 +39,7 @@
 * belongs_to: author
 * belongs_to: post
 * has_many: likes
-# connections
+# Connections
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
 | ```id```            | integer   | not null, primary key          |
@@ -51,7 +51,7 @@
 * foreign_key: connection_id (whom the user is connected with)
 * belongs_to: user
 * belongs_to: connection
-# likes
+# Likes
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
