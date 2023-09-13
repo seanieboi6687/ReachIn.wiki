@@ -15,3 +15,8 @@
 * ```POST /api/comments``` CREATE a comment
 * ```PATCH /api/comments/:comment_id``` UPDATE a comment
 * ```DELETE /api/comments/:comment_id``` DELETE a comment
+# ```connections```
+* ```GET /api/connections``` GET all connections
+* ```GET /api/connections/:connection_id``` GET a single connection
+* ```POST /api/connections/new``` CREATE a connection
+* ```DELETE /api/connections/:connection_id`` DELETE a connection
