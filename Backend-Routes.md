@@ -9,3 +9,9 @@
 * ```POST /api/posts``` CREATE a post
 * ```PATCH /api/posts/:post_id``` UPDATE a post
 * ```DELETE /api/posts/:post_id``` DELETE a post
+# ```comments```
+* ```GET /api/comments``` GET all comments
+* ```GET /api/comments/:comment_id``` GET a single comment
+* ```POST /api/comments``` CREATE a comment
+* ```PATCH /api/comments/:comment_id``` UPDATE a comment
+* ```DELETE /api/comments/:comment_id``` DELETE a comment
