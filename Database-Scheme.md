@@ -27,7 +27,7 @@
 * has_many: comments
 * has_many: likes
 # comments
-| column name | data type | details                        |
+| column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | author_id   | integer   | not null, indexed, foreign key |
@@ -40,7 +40,7 @@
 * belongs_to: post
 * has_many: likes
 # connections
-| column name   | data type | details                        |
+| column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, indexed, foreign key |
@@ -52,7 +52,7 @@
 * belongs_to: user
 * belongs_to: connection
 # likes
-| column name | data type | details               |
+| column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | liker_id    | integer   | not null, foreign key |
