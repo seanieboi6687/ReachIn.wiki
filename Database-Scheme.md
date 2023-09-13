@@ -1,5 +1,5 @@
 # users
-| column name     | data type | details                   |
+| column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
