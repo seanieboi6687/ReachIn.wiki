@@ -14,11 +14,11 @@
 # 5. Posts (2 Days)
 * Newsfeed displays all posts regardless of connection.
 * Users can view posts made by their connections sorted by time descending.
-* Users will have option to comment/like directly within the newsfeed.
+* Users will have the option to comment/like directly within the newsfeed.
 # 6. Connections (2 Days)
 * Users can view/add/remove connections.
 # 7. Likes (1.5 Days)
-* Users can like/unlike posts and comments.
+* Users can like/unlike posts.
 # 8. Production README (0.5 Days)
 # 9. Future/Bonuses
 1. Connection Request/Acceptance
