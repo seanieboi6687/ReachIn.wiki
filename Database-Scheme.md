@@ -47,8 +47,8 @@
 | connection_id | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
-* foreign_key: user_id
-* foreign_key: connection_id
+* foreign_key: user_id (users table)
+* foreign_key: connection_id (whom the user is connected with)
 * belongs_to: user
 * belongs_to: connection
 # likes
