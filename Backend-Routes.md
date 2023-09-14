@@ -1,3 +1,6 @@
+# HTML
+* ```GET /``` - ```StaticPagesController#Frontendindex```
+# API Endpoints
 # ```sessions```
 * ```POST /api/session``` - Sign In
 * ```DELETE /api/session``` - Sign Out
