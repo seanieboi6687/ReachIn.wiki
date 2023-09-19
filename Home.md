@@ -1,7 +1,7 @@
-Welcome to the ReachOut wiki!
+Welcome to the ReachIn wiki!
 
-# ReachOut Design Documents
-[ReachOut Live](https://reachin-webservice.onrender.com)
+# ReachIn Design Documents
+[ReachIn Live](https://reachin-webservice.onrender.com)
 * [Feature List](https://github.com/seanieboi6687/ReachOut/wiki/Feature-List)
 * [Database Scheme](https://github.com/seanieboi6687/ReachOut/wiki/Database-Scheme)
 * [Frontend Routes](https://github.com/seanieboi6687/ReachOut/wiki/Frontend-Routes)
